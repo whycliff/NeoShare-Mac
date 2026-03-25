@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>NeoShare</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.neoshare.macos</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>NeoShare</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>Copyright © 2026 NeoShare. All rights reserved.</string>
+	<key>NSMainStoryboardFile</key>
+	<string></string>
+	<key>NSPrincipalClass</key>
+	<string>$(EXECUTABLE_NAME).App</string>
+	
+	<!-- Required permissions -->
+	<key>NSScreenRecordingUsageDescription</key>
+	<string>NeoShare needs permission to capture your screen for streaming to Android devices.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>NeoShare needs microphone access to capture audio for streaming.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>NeoShare needs location access to detect Wi-Fi network information.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>NeoShare needs location access to detect Wi-Fi network information.</string>
+	
+	<!-- App Settings -->
+	<key>NSRequiresIPhoneOS</key>
+	<false/>
+	<key>NSSupportsAutomaticGraphicsSwitching</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	
+	<!-- Network settings -->
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_http._tcp</string>
+		<string>_ws._tcp</string>
+	</array>
+	
+	<!-- Security settings -->
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>NeoShare needs access to your local network to connect with Android devices.</string>
+	<key>NSBonjourServiceTypes</key>
+	<array>
+		<string>_websocket._tcp</string>
+	</array>
+</dict>
+</plist>

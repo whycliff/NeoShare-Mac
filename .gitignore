@@ -1,0 +1,77 @@
+# Xcode
+.DS_Store
+.idxswiftmodule
+xcworkspace/
+*.xcodeproj/.build/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+DerivedData/
+.swiftpm/
+
+# Swift Package Manager
+.build/
+.swiftpm/xcode/
+*.xcworkspace
+
+# Build outputs
+build/
+dist/
+release/
+debug/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# iOS
+Pods/
+Podfile.lock
+
+# Certificates
+*.p12
+*.mobileprovision
+*.ipa
+*.dSYM
+
+# Logs
+*.log
+logs/
+
+# App Store Connect
+*.ipa
+*.dSYM.zip
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Environment
+.env
+.env.local
+
+# OS
+Thumbs.db
+ehthumbs.db
+
+# DMG
+*.dmg
+
+# App Store artifacts
+*.xcarchive
+
+# Code coverage
+coverage/
+*.coverage
+.xcodeproj/xcshareddata/
